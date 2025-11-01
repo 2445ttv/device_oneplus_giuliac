@@ -29,6 +29,9 @@ PRODUCT_COPY_FILES += \
 # Dolby Vision
 $(call soong_config_set_bool,dolby_vision,target_supports_dolby_vision,true)
 
+# Fingerprint
+TARGET_HAS_UDFPS := true
+
 # HIDL
 PRODUCT_PACKAGES += \
     android.hidl.allocator@1.0-service \
