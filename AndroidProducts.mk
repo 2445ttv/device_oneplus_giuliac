@@ -5,4 +5,10 @@
 #
 
 PRODUCT_MAKEFILES := \
-    $(LOCAL_DIR)/infinity_giuliac.mk
+    $(LOCAL_DIR)/lineage_giuliac.mk
+
+COMMON_LUNCH_CHOICES := \
+    lineage_giuliac-eng \
+    lineage_giuliac-user \
+    lineage_giuliac-userdebug
+    
