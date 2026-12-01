@@ -12,16 +12,10 @@ $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 $(call inherit-product, device/oneplus/giuliac/device.mk)
 
 # Inherit some common Infinity stuff.
-$(call inherit-product, vendor/infinity/config/common_full_phone.mk)
-
-# Infinity flags
-INFINITY_MAINTAINER := o_O
-INFINITY_BUILD_TYPE := UNOFFICIAL
-TARGET_HAS_UDFPS := true
-WITH_GAPPS := true
+$(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
 # Device identifier
-PRODUCT_NAME := infinity_giuliac
+PRODUCT_NAME := lineage_giuliac
 PRODUCT_DEVICE := giuliac
 PRODUCT_MANUFACTURER := OnePlus
 PRODUCT_BRAND := OnePlus
@@ -36,3 +30,4 @@ PRODUCT_BUILD_PROP_OVERRIDES += \
     DeviceProduct=PKG110 \
     SystemDevice=OP5D2BL1 \
     SystemName=PKG110
+
