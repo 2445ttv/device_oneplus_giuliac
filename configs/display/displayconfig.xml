@@ -1,322 +1,196 @@
-<?xml version='1.0' encoding='utf-8' standalone='yes' ?>
-<!--
-Copyright (c) 2023, The Linux Foundation. All rights reserved.
-
-Redistribution and use in source and binary forms, with or without
-modification, are permitted provided that the following conditions are
-met:
-    * Redistributions of source code must retain the above copyright
-      notice, this list of conditions and the following disclaimer.
-    * Redistributions in binary form must reproduce the above
-      copyright notice, this list of conditions and the following
-      disclaimer in the documentation and/or other materials provided
-      with the distribution.
-    * Neither the name of The Linux Foundation nor the names of its
-      contributors may be used to endorse or promote products derived
-      from this software without specific prior written permission.
-
-THIS SOFTWARE IS PROVIDED "AS IS" AND ANY EXPRESS OR IMPLIED
-WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF
-MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NON-INFRINGEMENT
-ARE DISCLAIMED.  IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS
-BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR
-CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
-SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR
-BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY,
-WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE
-OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN
-IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
--->
-
-<!--
-Changes from Qualcomm Innovation Center are provided under the following license:
-
-Copyright (c) 2023 Qualcomm Innovation Center, Inc. All rights reserved.
-SPDX-License-Identifier: BSD-3-Clause-Clear
--->
-
+<?xml version="1.0" encoding="UTF-8"?>
 <displayConfiguration>
-  <densityMapping>
-    <density>
-      <height>2376</height>
-      <width>1080</width>
-      <density>450</density>
-    </density>
-    <density>
-      <height>2780</height>
-      <width>1264</width>
-      <density>560</density>
-    </density>
-  </densityMapping>
-  <screenBrightnessMap interpolation="linear">
-    <point>
-      <value>0.0000</value>
-      <nits>0.2289</nits>
-    </point>
-    <point>
-      <value>0.0195</value>
-      <nits>4.4509</nits>
-    </point>
-    <point>
-      <value>0.0392</value>
-      <nits>6.8769</nits>
-    </point>
-    <point>
-      <value>0.0587</value>
-      <nits>11.6512</nits>
-    </point>
-    <point>
-      <value>0.0784</value>
-      <nits>18.5109</nits>
-    </point>
-    <point>
-      <value>0.0980</value>
-      <nits>27.5286</nits>
-    </point>
-    <point>
-      <value>0.1176</value>
-      <nits>38.3354</nits>
-    </point>
-    <point>
-      <value>0.1372</value>
-      <nits>49.5442</nits>
-    </point>
-    <point>
-      <value>0.1568</value>
-      <nits>64.2686</nits>
-    </point>
-    <point>
-      <value>0.1764</value>
-      <nits>81.6825</nits>
-    </point>
-    <point>
-      <value>0.1961</value>
-      <nits>99.8549</nits>
-    </point>
-    <point>
-      <value>0.2156</value>
-      <nits>117.9603</nits>
-    </point>
-    <point>
-      <value>0.2353</value>
-      <nits>132.6605</nits>
-    </point>
-    <point>
-      <value>0.2548</value>
-      <nits>153.7292</nits>
-    </point>
-    <point>
-      <value>0.2744</value>
-      <nits>177.8811</nits>
-    </point>
-    <point>
-      <value>0.2941</value>
-      <nits>203.9206</nits>
-    </point>
-    <point>
-      <value>0.3136</value>
-      <nits>232.8468</nits>
-    </point>
-    <point>
-      <value>0.3333</value>
-      <nits>265.5024</nits>
-    </point>
-    <point>
-      <value>0.3528</value>
-      <nits>300.7833</nits>
-    </point>
-    <point>
-      <value>0.3725</value>
-      <nits>339.1603</nits>
-    </point>
-    <point>
-      <value>0.3921</value>
-      <nits>379.3092</nits>
-    </point>
-    <point>
-      <value>0.4117</value>
-      <nits>422.9130</nits>
-    </point>
-    <point>
-      <value>0.4313</value>
-      <nits>467.6717</nits>
-    </point>
-    <point>
-      <value>0.4509</value>
-      <nits>515.9362</nits>
-    </point>
-    <point>
-      <value>0.4705</value>
-      <nits>567.4022</nits>
-    </point>
-    <point>
-      <value>0.4902</value>
-      <nits>621.2638</nits>
-    </point>
-    <point>
-      <value>0.5097</value>
-      <nits>652.9980</nits>
-    </point>
-    <point>
-      <value>0.5294</value>
-      <nits>657.4003</nits>
-    </point>
-    <point>
-      <value>0.5490</value>
-      <nits>663.0907</nits>
-    </point>
-    <point>
-      <value>0.5686</value>
-      <nits>666.9472</nits>
-    </point>
-    <point>
-      <value>0.5882</value>
-      <nits>672.5456</nits>
-    </point>
-    <point>
-      <value>0.6077</value>
-      <nits>677.9654</nits>
-    </point>
-    <point>
-      <value>0.6274</value>
-      <nits>682.5966</nits>
-    </point>
-    <point>
-      <value>0.6471</value>
-      <nits>687.7337</nits>
-    </point>
-    <point>
-      <value>0.6666</value>
-      <nits>691.9226</nits>
-    </point>
-    <point>
-      <value>0.6862</value>
-      <nits>697.3131</nits>
-    </point>
-    <point>
-      <value>0.7058</value>
-      <nits>701.3130</nits>
-    </point>
-    <point>
-      <value>0.7254</value>
-      <nits>707.0514</nits>
-    </point>
-    <point>
-      <value>0.7451</value>
-      <nits>712.5063</nits>
-    </point>
-    <point>
-      <value>0.7646</value>
-      <nits>718.2969</nits>
-    </point>
-    <point>
-      <value>0.7843</value>
-      <nits>723.9837</nits>
-    </point>
-    <point>
-      <value>0.8038</value>
-      <nits>728.3262</nits>
-    </point>
-    <point>
-      <value>0.8235</value>
-      <nits>734.2028</nits>
-    </point>
-    <point>
-      <value>0.8431</value>
-      <nits>739.4332</nits>
-    </point>
-    <point>
-      <value>0.8627</value>
-      <nits>744.2439</nits>
-    </point>
-    <point>
-      <value>0.8823</value>
-      <nits>750.5568</nits>
-    </point>
-    <point>
-      <value>0.9018</value>
-      <nits>755.1467</nits>
-    </point>
-    <point>
-      <value>0.9215</value>
-      <nits>760.6885</nits>
-    </point>
-    <point>
-      <value>0.9412</value>
-      <nits>766.5874</nits>
-    </point>
-    <point>
-      <value>0.9607</value>
-      <nits>770.8062</nits>
-    </point>
-    <point>
-      <value>0.9803</value>
-      <nits>776.6059</nits>
-    </point>
-    <point>
-      <value>1.0000</value>
-      <nits>782.4283</nits>
-    </point>
-  </screenBrightnessMap>
+    <densityMapping>
+        <density>
+            <height>2376</height>
+            <width>1080</width>
+            <density>450</density>
+        </density>
+        <density>
+            <height>2780</height>
+            <width>1264</width>
+            <density>560</density>
+        </density>
+    </densityMapping>
 
-  <highBrightnessMode enabled="true">
-    <transitionPoint>0.85</transitionPoint>
-    <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
+    <!-- AA577 P_3 Apollo calibration. HWC maps 0..1 to panel levels 1..4094.
+         Level 32 is the first calibrated level and 3515 ends the normal range. -->
+    <screenBrightnessMap interpolation="linear">
+        <point><value>0.00000000</value><nits>0.0000</nits></point>
+        <point><value>0.00757391</value><nits>2.0160</nits></point>
+        <point><value>0.01148302</value><nits>2.1431</nits></point>
+        <point><value>0.01539214</value><nits>2.2759</nits></point>
+        <point><value>0.01930125</value><nits>2.4145</nits></point>
+        <point><value>0.02174445</value><nits>2.5011</nits></point>
+        <point><value>0.02516492</value><nits>2.6340</nits></point>
+        <point><value>0.02907403</value><nits>2.7841</nits></point>
+        <point><value>0.03298315</value><nits>2.9516</nits></point>
+        <point><value>0.03689226</value><nits>3.1191</nits></point>
+        <point><value>0.04080137</value><nits>3.3097</nits></point>
+        <point><value>0.04471049</value><nits>3.5234</nits></point>
+        <point><value>0.04861960</value><nits>3.7313</nits></point>
+        <point><value>0.05252871</value><nits>3.9450</nits></point>
+        <point><value>0.05643783</value><nits>4.1645</nits></point>
+        <point><value>0.06034694</value><nits>4.4070</nits></point>
+        <point><value>0.06425605</value><nits>4.6496</nits></point>
+        <point><value>0.07011972</value><nits>5.0423</nits></point>
+        <point><value>0.07598339</value><nits>5.4744</nits></point>
+        <point><value>0.08184706</value><nits>5.9449</nits></point>
+        <point><value>0.08771073</value><nits>6.4294</nits></point>
+        <point><value>0.09357440</value><nits>6.9622</nits></point>
+        <point><value>0.09943807</value><nits>7.5823</nits></point>
+        <point><value>0.10530174</value><nits>8.1781</nits></point>
+        <point><value>0.11116541</value><nits>8.8296</nits></point>
+        <point><value>0.11702908</value><nits>9.4957</nits></point>
+        <point><value>0.12289275</value><nits>10.4438</nits></point>
+        <point><value>0.12875642</value><nits>11.5500</nits></point>
+        <point><value>0.13462009</value><nits>12.6864</nits></point>
+        <point><value>0.14048376</value><nits>13.8970</nits></point>
+        <point><value>0.14634743</value><nits>15.2651</nits></point>
+        <point><value>0.15221110</value><nits>16.6677</nits></point>
+        <point><value>0.15807477</value><nits>18.2152</nits></point>
+        <point><value>0.16393844</value><nits>19.9186</nits></point>
+        <point><value>0.16980211</value><nits>21.6495</nits></point>
+        <point><value>0.17566578</value><nits>23.4535</nits></point>
+        <point><value>0.18152945</value><nits>25.1103</nits></point>
+        <point><value>0.18739312</value><nits>26.7475</nits></point>
+        <point><value>0.19325678</value><nits>28.6217</nits></point>
+        <point><value>0.19912045</value><nits>30.4743</nits></point>
+        <point><value>0.20498412</value><nits>32.5847</nits></point>
+        <point><value>0.21084779</value><nits>34.6337</nits></point>
+        <point><value>0.21671146</value><nits>36.8800</nits></point>
+        <point><value>0.22257513</value><nits>39.2143</nits></point>
+        <point><value>0.22843880</value><nits>41.7223</nits></point>
+        <point><value>0.23430247</value><nits>44.3250</nits></point>
+        <point><value>0.24016614</value><nits>47.1146</nits></point>
+        <point><value>0.24602981</value><nits>49.8163</nits></point>
+        <point><value>0.24896165</value><nits>51.2032</nits></point>
+        <point><value>0.25482532</value><nits>54.0387</nits></point>
+        <point><value>0.26068899</value><nits>56.9126</nits></point>
+        <point><value>0.26655266</value><nits>60.0839</nits></point>
+        <point><value>0.27241633</value><nits>63.2449</nits></point>
+        <point><value>0.27828000</value><nits>66.3302</nits></point>
+        <point><value>0.28414366</value><nits>68.9841</nits></point>
+        <point><value>0.29000733</value><nits>71.8148</nits></point>
+        <point><value>0.29587100</value><nits>74.7089</nits></point>
+        <point><value>0.30759834</value><nits>80.9374</nits></point>
+        <point><value>0.31932568</value><nits>87.6095</nits></point>
+        <point><value>0.33105302</value><nits>94.6152</nits></point>
+        <point><value>0.34278036</value><nits>102.1101</nits></point>
+        <point><value>0.35450770</value><nits>109.8394</nits></point>
+        <point><value>0.36623504</value><nits>118.2550</nits></point>
+        <point><value>0.37796238</value><nits>126.9223</nits></point>
+        <point><value>0.38968972</value><nits>136.0810</nits></point>
+        <point><value>0.40141706</value><nits>145.4919</nits></point>
+        <point><value>0.41314440</value><nits>155.5011</nits></point>
+        <point><value>0.42487174</value><nits>166.4116</nits></point>
+        <point><value>0.43659908</value><nits>177.3315</nits></point>
+        <point><value>0.44832642</value><nits>188.8135</nits></point>
+        <point><value>0.46005376</value><nits>200.6746</nits></point>
+        <point><value>0.47178109</value><nits>212.0822</nits></point>
+        <point><value>0.48350843</value><nits>223.5034</nits></point>
+        <point><value>0.49523577</value><nits>235.4591</nits></point>
+        <point><value>0.50696311</value><nits>247.9758</nits></point>
+        <point><value>0.51869045</value><nits>260.7212</nits></point>
+        <point><value>0.53041779</value><nits>274.2883</nits></point>
+        <point><value>0.54214513</value><nits>287.7328</nits></point>
+        <point><value>0.55387247</value><nits>301.6545</nits></point>
+        <point><value>0.56559981</value><nits>316.1903</nits></point>
+        <point><value>0.57732715</value><nits>331.3667</nits></point>
+        <point><value>0.58905449</value><nits>346.7958</nits></point>
+        <point><value>0.60078183</value><nits>361.9186</nits></point>
+        <point><value>0.61250917</value><nits>378.1102</nits></point>
+        <point><value>0.62423651</value><nits>394.4067</nits></point>
+        <point><value>0.63596385</value><nits>411.5325</nits></point>
+        <point><value>0.64769119</value><nits>429.2228</nits></point>
+        <point><value>0.65941852</value><nits>446.5453</nits></point>
+        <point><value>0.67114586</value><nits>465.2163</nits></point>
+        <point><value>0.68287320</value><nits>483.6597</nits></point>
+        <point><value>0.69460054</value><nits>502.0063</nits></point>
+        <point><value>0.70632788</value><nits>521.7616</nits></point>
+        <point><value>0.71805522</value><nits>541.2426</nits></point>
+        <point><value>0.72978256</value><nits>560.2340</nits></point>
+        <point><value>0.74150990</value><nits>580.6722</nits></point>
+        <point><value>0.75323724</value><nits>600.9584</nits></point>
+        <point><value>0.76496458</value><nits>622.1856</nits></point>
+        <point><value>0.77669192</value><nits>642.6580</nits></point>
+        <point><value>0.78841926</value><nits>664.0624</nits></point>
+        <point><value>0.80014660</value><nits>685.8266</nits></point>
+        <point><value>0.81187394</value><nits>706.9431</nits></point>
+        <point><value>0.82360128</value><nits>731.4325</nits></point>
+        <point><value>0.83532861</value><nits>753.0045</nits></point>
+        <point><value>0.84754459</value><nits>778.6408</nits></point>
+        <point><value>0.85243098</value><nits>788.3270</nits></point>
+        <point><value>0.85389690</value><nits>791.0714</nits></point>
+        <point><value>0.85658442</value><nits>795.5165</nits></point>
+        <point><value>0.85853897</value><nits>799.7600</nits></point>
+        <point><value>0.85976057</value><nits>806.9085</nits></point>
+        <point><value>0.86220377</value><nits>820.7254</nits></point>
+        <point><value>0.86709016</value><nits>848.3592</nits></point>
+        <point><value>0.87686294</value><nits>903.6269</nits></point>
+        <point><value>0.89640851</value><nits>1014.1623</nits></point>
+        <point><value>0.93305644</value><nits>1221.4162</nits></point>
+        <point><value>0.96970438</value><nits>1428.6701</nits></point>
+        <point><value>1.00000000</value><nits>1600.0000</nits></point>
+    </screenBrightnessMap>
 
-    <minimumLux>4500</minimumLux>
-    <timing>
-      <timeWindowSecs>600</timeWindowSecs>   // Window in which we restrict HBM.
-      <timeMaxSecs>300</timeMaxSecs>         // Maximum time of HBM allowed in that window.
-      <timeMinSecs>30</timeMinSecs>          // Minimum time remaining required to switch
-    </timing>                                //   HBM on for.
+    <highBrightnessMode enabled="true">
+        <transitionPoint>0.85853897</transitionPoint>
+        <minimumHdrPercentOfScreen>0.1</minimumHdrPercentOfScreen>
 
-    <sdrHdrRatioMap>
-      <point>
-        <sdrNits>2.0</sdrNits>
-        <hdrRatio>8.0</hdrRatio>
-      </point>
-      <point>
-        <sdrNits>50.0</sdrNits>
-        <hdrRatio>7.0</hdrRatio>
-      </point>
-      <point>
-        <sdrNits>100.0</sdrNits>
-        <hdrRatio>6.0</hdrRatio>
-      </point>
-      <point>
-        <sdrNits>200.0</sdrNits>
-        <hdrRatio>5.0</hdrRatio>
-      </point>
-      <point>
-        <sdrNits>300.0</sdrNits>
-        <hdrRatio>4.0</hdrRatio>
-      </point>
-      <point>
-        <sdrNits>350.0</sdrNits>
-        <hdrRatio>3.4</hdrRatio>
-      </point>
-      <point>
-        <sdrNits>500.0</sdrNits>
-        <hdrRatio>2.4</hdrRatio>
-      </point>
-      <point>
-        <sdrNits>650.0</sdrNits>
-        <hdrRatio>1.84</hdrRatio>
-      </point>
-      <point>
-        <sdrNits>720.0</sdrNits>
-        <hdrRatio>1.67</hdrRatio>
-      </point>
-      <point>
-        <sdrNits>782.4283</sdrNits>
-        <hdrRatio>1.53</hdrRatio>
-      </point>
-    </sdrHdrRatioMap>
-  </highBrightnessMode>
-  <screenBrightnessRampFastDecrease>0.06</screenBrightnessRampFastDecrease>
-  <screenBrightnessRampFastIncrease>0.06</screenBrightnessRampFastIncrease>
-  <screenBrightnessRampSlowDecrease>0.04</screenBrightnessRampSlowDecrease>
-  <screenBrightnessRampSlowIncrease>0.04</screenBrightnessRampSlowIncrease>
-  <screenBrightnessRampIncreaseMaxMillis>1000</screenBrightnessRampIncreaseMaxMillis>
-  <screenBrightnessRampDecreaseMaxMillis>1000</screenBrightnessRampDecreaseMaxMillis>
+        <minimumLux>10000</minimumLux>
+        <timing>
+            <timeWindowSecs>1800</timeWindowSecs>
+            <timeMaxSecs>300</timeMaxSecs>
+            <timeMinSecs>60</timeMinSecs>
+        </timing>
+        <sdrHdrRatioMap>
+            <point>
+                <sdrNits>2.0</sdrNits>
+                <hdrRatio>8.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>50.0</sdrNits>
+                <hdrRatio>7.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>100.0</sdrNits>
+                <hdrRatio>6.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>200.0</sdrNits>
+                <hdrRatio>5.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>300.0</sdrNits>
+                <hdrRatio>4.0</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>350.0</sdrNits>
+                <hdrRatio>3.4</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>500.0</sdrNits>
+                <hdrRatio>2.4</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>650.0</sdrNits>
+                <hdrRatio>1.84</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>720.0</sdrNits>
+                <hdrRatio>1.67</hdrRatio>
+            </point>
+            <point>
+                <sdrNits>782.4283</sdrNits>
+                <hdrRatio>1.53</hdrRatio>
+            </point>
+        </sdrHdrRatioMap>
+    </highBrightnessMode>
+    <screenBrightnessRampFastDecrease>0.06</screenBrightnessRampFastDecrease>
+    <screenBrightnessRampFastIncrease>0.06</screenBrightnessRampFastIncrease>
+    <screenBrightnessRampSlowDecrease>0.04</screenBrightnessRampSlowDecrease>
+    <screenBrightnessRampSlowIncrease>0.04</screenBrightnessRampSlowIncrease>
+    <screenBrightnessRampIncreaseMaxMillis>3000</screenBrightnessRampIncreaseMaxMillis>
+    <screenBrightnessRampDecreaseMaxMillis>3000</screenBrightnessRampDecreaseMaxMillis>
 </displayConfiguration>
